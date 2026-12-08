@@ -81,7 +81,3 @@ We are passionate about creating tools that make learning complex concepts easie
 ## Contributing
 
 We welcome contributions from the community! If you have any ideas, suggestions, or bug reports, please feel free to open an issue or submit a pull request. We believe that with your help, we can make this simulator even better.
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
